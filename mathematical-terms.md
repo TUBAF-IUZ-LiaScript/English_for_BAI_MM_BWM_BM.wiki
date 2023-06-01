@@ -15,4 +15,20 @@ This is the wiki for mathematical terms.
 - circumference
 - volume
 - area
--
+- function
+- pi
+- constant
+- Napier's constant
+- axis
+- perpendicular
+- coordinates
+- coordinate system
+- dimension
+- cube
+- pyramide
+- circle
+- rectangle
+- triangle
+- pentagon
+- hexagon
+- 
