@@ -1,4 +1,4 @@
-This is the wiki for computer science terms.
+* This is the wiki for computer science terms.
 
 - Algorithm
 - Big data
