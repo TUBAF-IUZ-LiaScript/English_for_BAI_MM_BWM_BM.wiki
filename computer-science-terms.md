@@ -12,3 +12,22 @@ This is the wiki for computer science terms.
 - Cryptography
 - Software engineering
 - Data analytics
+- Programming language
+- Operating system
+- User Interface
+- Internet protocol
+- Parallel computing
+- Robotics
+- Object oriented porgramming
+- Procedural programming
+- Embedded Systems
+- Database
+- Compiler
+- Processor
+- Solid state drive (SSD)
+- Graphics card
+- Loop
+- If statement
+- Exception
+- Stack Overflow
+
