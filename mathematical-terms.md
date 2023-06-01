@@ -38,3 +38,4 @@ This is the wiki for mathematical terms.
 - determinant
 - integral
 - modulus
+- Cauchy-Schwarz-inequality
