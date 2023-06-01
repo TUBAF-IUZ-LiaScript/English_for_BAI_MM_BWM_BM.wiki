@@ -31,4 +31,5 @@ This is the wiki for mathematical terms.
 - triangle
 - pentagon
 - hexagon
+- angle
 - 
