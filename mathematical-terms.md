@@ -11,4 +11,8 @@ This is the wiki for mathematical terms.
 - sum
 - parabola
 - function
-- 
+- radius
+- circumference
+- volume
+- area
+-
