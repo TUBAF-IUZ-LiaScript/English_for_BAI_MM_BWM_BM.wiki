@@ -18,7 +18,7 @@
 - Internet protocol
 - Parallel computing
 - Robotics
-- Object oriented porgramming
+- Object oriented programming
 - Procedural programming
 - Embedded Systems
 - Database
