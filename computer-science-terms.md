@@ -30,4 +30,8 @@
 - If statement
 - Exception
 - Stack Overflow
+- Integer
+- Boolean variable
+- NAND
+- Sebastian Zug
 
