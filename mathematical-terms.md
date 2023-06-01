@@ -10,7 +10,6 @@ This is the wiki for mathematical terms.
 - factor
 - sum
 - parabola
-- function
 - radius
 - circumference
 - volume
