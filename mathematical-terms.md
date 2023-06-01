@@ -32,7 +32,7 @@ This is the wiki for mathematical terms.
 - pentagon
 - hexagon
 - angle
-- - convergence
+- convergence
 - continuous
 - limit
 - derivative
