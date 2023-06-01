@@ -25,7 +25,7 @@ This is the wiki for mathematical terms.
 - coordinate system
 - dimension
 - cube
-- pyramide
+- pyramid
 - circle
 - rectangle
 - triangle
