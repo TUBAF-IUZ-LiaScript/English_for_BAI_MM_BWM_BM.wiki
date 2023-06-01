@@ -32,4 +32,9 @@ This is the wiki for mathematical terms.
 - pentagon
 - hexagon
 - angle
-- 
+- - convergence
+- continuous
+- limit
+- derivative
+- determinant
+- integral
